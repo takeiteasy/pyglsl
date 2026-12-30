@@ -1,15 +1,16 @@
 [build-system]
-requires = ["setuptools>=72.0"]
+requires = ["setuptools>=77.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "pyglsl"
-version = "0.1.0"
+version = "0.1.1"
 authors = [
   { name="George Watson", email="gigolo@hotmail.co.uk" },
 ]
 description = "Transform Python to GLSL"
 readme = "README.md"
+license = "GPL-3.0-or-later"
 requires-python = ">=3.10"
 dependencies = [
     "attrs>=23.1.0,<26.0.0"
@@ -20,7 +21,6 @@ classifiers = [
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
-    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
     "Operating System :: OS Independent",
 ]
 
